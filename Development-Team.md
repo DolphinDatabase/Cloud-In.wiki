@@ -1,0 +1,7 @@
+- Beatriz Medeiros de Oliveira Santos (PO) [LinkedIn](https://www.linkedin.com/in/bea-medeiros/), [Github](https://github.com/beamedeiros)
+- Pedro Motta Silva (SM) [LinkedIn](https://www.linkedin.com/in/pedro-motta-7471021a9), [Github](https://github.com/pdrMottaS) 
+- Kauã Walbon Santos Borgarelli Tavares (DEV) - [LinkedIn](https://www.linkedin.com/in/kau%C3%A3-borgarelli-5bb67220a/), [GitHub](https://github.com/Borgarelli)
+- Abraão Henrique Vasconcelos Lourenço (DEV) - [LinkedIn](https://www.linkedin.com/in/abraaovasconcelos/), [Github](https://github.com/AbraaoHenriqueVasconcelos2)
+- Renata Garcia Nonato (DEV) [LinkedIn](https://www.linkedin.com/in/renata-garcia-2a84821b7/), [Github](https://github.com/Renatagarcianonato)
+- Hamilton Roberto da Silva Zanini (DEV) [LinkedIn](https://www.linkedin.com/in/hamilton-zanini-94a327191/), [Github](https://github.com/hrszanini)
+- Victor Araujo Paula Cavichioli (DEV) [LinkedIn](https://www.linkedin.com/in/victor-araujo-paula-cavichioli-9ab48418b/), [Github](https://github.com/VictorCavichioli)
