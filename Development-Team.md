@@ -5,4 +5,4 @@
 - Renata Garcia Nonato (DEV) [LinkedIn](https://www.linkedin.com/in/renata-garcia-2a84821b7/), [Github](https://github.com/Renatagarcianonato)
 - Hamilton Roberto da Silva Zanini (DEV) [LinkedIn](https://www.linkedin.com/in/hamilton-zanini-94a327191/), [Github](https://github.com/hrszanini)
 - Victor Araujo Paula Cavichioli (DEV) [LinkedIn](https://www.linkedin.com/in/victor-araujo-paula-cavichioli-9ab48418b/), [Github](https://github.com/VictorCavichioli)
-- Marcos Kisto (DEV) [LinkedIn](https://www.linkedin.com/in/marcos-kisto-786494212/), [Github](https://github.com/MarcosKisto)
+- Marcos dos Santos Sousa Calixto (DEV) [LinkedIn](https://www.linkedin.com/in/marcos-kisto-786494212/), [Github](https://github.com/MarcosKisto)
